@@ -1,8 +1,13 @@
+import ColorBox from "./ColorBox";
+
 export default function App() {
   return (
-    <div>
+    <div style={{
+      textAlign: "center",
+      marginTop: "30px",
+    }}>
       <h1> 🎨 Color Switcher App </h1>
-      <p>Click the button to the BackGround Color</p>
+      <ColorBox />
     </div>
   );
 }
