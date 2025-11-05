@@ -38,6 +38,7 @@ function ColorBox() {
 
                 <p>Current Color: <strong>{currentColor}</strong></p>
             </div>
+        </div>
             );
 }
 
